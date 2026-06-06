@@ -1,0 +1,1 @@
+PantallaFinal.o: PantallaFinal.s
